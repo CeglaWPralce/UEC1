@@ -11,3 +11,4 @@ xvlog.pb
 .dvt/*
 !.dvt/default.build
 !.dvt/default.ls
+xsim.dir/
