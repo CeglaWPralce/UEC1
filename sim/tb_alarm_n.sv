@@ -1,9 +1,9 @@
 module tb_alarm_n;
     /* Local variables and signals */
-    logic y, a, b, c, d, e;
+    logic y_n, a, b, c, d, e;
     /* Submodules placement */
     alarm_n dut (
-    .y,
+    .y_n,
     .a,
     .b,
     .c,
@@ -18,6 +18,8 @@ module tb_alarm_n;
     d = 1'b0;
     e = 1'b0;
 
+    $monitor ("time=%0t a=%0b| b=%0b| c=%0b| d=%0b| e=%0b| y_n=%0b", $time, a, b, c, d, e, y_n);
+
     for (int i = 0; i < 32; ++i) begin
         a = i[0];
         b = i[1];
@@ -27,7 +29,7 @@ module tb_alarm_n;
         #1;   
     end
 
-    $monitor ("time=%0t a=%0b| b=%0b| c=%0b| d=%0b| e=%0b| y=%0b", $time, a, b, c, d, e, y);
+    
     
     $finish;
     end

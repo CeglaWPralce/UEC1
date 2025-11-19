@@ -1,5 +1,5 @@
 module alarm_n (
-    output logic y,
+    output logic y_n,
     input logic a,
     input logic b,
     input logic c,
@@ -7,5 +7,5 @@ module alarm_n (
     input logic e
     );
     /* Signals assignments */
-    assign y = a & b & c & d & e;
+    assign y_n = a & b & c & d & e;
 endmodule
