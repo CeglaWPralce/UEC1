@@ -1,5 +1,6 @@
 # All log files
 *.log
+*.jou
 
 
 xvlog.pb
