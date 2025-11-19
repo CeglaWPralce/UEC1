@@ -24,10 +24,11 @@ module tb_alarm_n;
         c = i[2];
         d = i[3];
         e = i[4];
-        #1;
-        $monitor ("time=%0t a=%0b| b=%0b| c=%0b| d=%0b| e=%0b| y=%0b", $time, a, b, c, d, e, y);
-        
+        #1;   
     end
+
+    $monitor ("time=%0t a=%0b| b=%0b| c=%0b| d=%0b| e=%0b| y=%0b", $time, a, b, c, d, e, y);
+    
     $finish;
     end
 endmodule
